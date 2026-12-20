@@ -1,0 +1,7 @@
+Residue_Name,Residue_ID,Chain_ID,Structure_Type,SASA_Angstrom2
+Tryptophan,47,A,Native,13.23921658
+Asparagine,33,B,Native,85.36523424
+,,,,
+,,,,
+Tryptophan,47,A,Pyrrole_Oxidized,9.448829547
+Aspartic Acid,33,B,Pyrrole_Oxidized,79.41061573
